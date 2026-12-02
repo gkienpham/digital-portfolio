@@ -1,0 +1,30 @@
+TRAINING: turn the pointer to SHORT or TALL, then press LEFT.
+Press RIGHT when you are done.
+Save at least 1 example(s) first.
+Saved example 1 : 214 mm -> -272 deg
+Saved example 2 : 391 mm -> -280 deg
+Saved example 3 : 362 mm -> -275 deg
+Saved example 4 : 156 mm -> -277 deg
+Saved example 5 : 100 mm -> -79 deg
+Saved example 6 : 139 mm -> -80 deg
+PREDICTING with K = 1
+Hold the sensor over a new object and press LEFT.
+40 mm -> pointer to -79 deg
+47 mm -> pointer to -79 deg
+77 mm -> pointer to -79 deg
+64 mm -> pointer to -79 deg
+55 mm -> pointer to -79 deg
+No object detected. Try again.
+40 mm -> pointer to -79 deg
+40 mm -> pointer to -79 deg
+238 mm -> pointer to -272 deg
+69 mm -> pointer to -79 deg
+40 mm -> pointer to -79 deg
+60 mm -> pointer to -79 deg
+246 mm -> pointer to -272 deg
+210 mm -> pointer to -272 deg
+40 mm -> pointer to -79 deg
+206 mm -> pointer to -272 deg
+53 mm -> pointer to -79 deg
+40 mm -> pointer to -79 deg
+206 mm -> pointer to -272 deg
